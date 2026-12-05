@@ -13,3 +13,7 @@ RUN sh /etc/nginx/openssl_req.sh
 
 COPY conf/nginx.conf /etc/nginx/nginx.conf
 
+# Check nginx configuration
+#RUN nginx -t
+
+CMD ["nginx", "-g", "daemon off;"]
