@@ -1,0 +1,5 @@
+; Database server configuration
+[mysqld]
+
+; IPv4 listening
+bind-address = 0.0.0.0.
